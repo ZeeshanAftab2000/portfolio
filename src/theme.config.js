@@ -13,7 +13,6 @@ export const OWNER = {
   links: {
     github: { label: "waleedahmad", url: "https://github.com/waleedahmad6199" },
     linkedin: { label: "Waleed Ahmad", url: "https://linkedin.com/in/waleedahmad" },
-    twitter: { label: "@waleedahmad", url: "https://twitter.com/waleedahmad" },
   },
   availability: "Open to opportunities",
 };
@@ -177,8 +176,8 @@ export const PROJECTS = [
 //  GITHUB STATS  — update manually or wire up GitHub API
 // ============================================================
 export const GITHUB_STATS = [
-  { label: "Public Repos", value: "24+" },
-  { label: "Contributions", value: "800+" },
-  { label: "Languages", value: "8" },
-  { label: "Stars Earned", value: "140+" },
+  { label: "Public Repos", value: "10+" },
+  { label: "Contributions", value: "30+" },
+  { label: "Languages", value: "5+" },
+  { label: "Stars Earned", value: "0" },
 ];
