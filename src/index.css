@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* ── CSS custom properties (light mode defaults) ────────────── */
+:root {
+  --console-accent: #06b6d4;
+  /* cyan-500  */
+  --console-accent-dim: rgba(6, 182, 212, .15);
+  --console-text-main: #111827;
+  --console-text-muted: #6b7280;
+  --console-text-inv: #ffffff;
+  --console-bg-glass: rgba(255, 255, 255, 0.88);
+  --console-bg-surface: rgba(249, 250, 251, 0.95);
+  --console-border: rgba(229, 231, 235, 0.9);
+  --console-scrollbar: rgba(0, 0, 0, 0.12);
+}
+
+/* ── Dark mode overrides ─────────────────────────────────────── */
+.dark {
+  --console-accent: #22d3ee;
+  /* cyan-400  */
+  --console-accent-dim: rgba(34, 211, 238, .12);
+  --console-text-main: #e5e7eb;
+  --console-text-muted: #6b7280;
+  --console-text-inv: #0c0c0e;
+  --console-bg-glass: rgba(17, 17, 19, 0.94);
+  --console-bg-surface: rgba(255, 255, 255, 0.03);
+  --console-border: rgba(255, 255, 255, 0.08);
+  --console-scrollbar: rgba(255, 255, 255, 0.10);
+}
+
+/* ── Tailwind v4: enable class-based dark mode ─────────────── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ── Base typography ────────────────────────────────────────── */
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .font-mono,
+  [class*="font-mono"] {
+    font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  }
+}
+
+/* ── Thin scrollbar for terminal panel ──────────────────────── */
+.terminal-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.terminal-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+}
