@@ -26,10 +26,10 @@ export const OWNER = {
 //  Set EMAILJS_ENABLED = true once all three values are filled in
 // ============================================================
 export const EMAILJS = {
-  enabled: false,                     // ← set to true after filling in keys below
-  serviceId: "YOUR_SERVICE_ID",      // e.g. "service_abc123"
-  templateId: "YOUR_TEMPLATE_ID",     // e.g. "template_xyz789"
-  publicKey: "YOUR_PUBLIC_KEY",      // e.g. "abcDEF_ghiJKL"
+  enabled: true,                     // ← set to true after filling in keys below
+  serviceId: "SERVICE_ID",      // e.g. "service_abc123"
+  templateId: "TEMPLATE_ID",     // e.g. "template_xyz789"
+  publicKey: "PUBLIC_KEY",      // e.g. "abcDEF_ghiJKL"
 };
 
 // ============================================================

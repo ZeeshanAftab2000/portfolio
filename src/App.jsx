@@ -464,12 +464,6 @@ function ContactSection() {
                 </a>
               ))}
             </div>
-            {!EMAILJS.enabled && (
-              <p className="mt-6 text-[12px] font-mono text-gray-400 dark:text-gray-500 border border-dashed border-gray-200 dark:border-white/[0.08] rounded-lg px-3 py-2 leading-relaxed">
-                💡 Form uses mailto fallback. Enable real delivery:<br />
-                Set <span className="text-cyan-500">EMAILJS.enabled = true</span> in theme.config.js
-              </p>
-            )}
           </div>
 
           <div className="rounded-xl border border-gray-200/80 dark:border-white/[0.08] p-6 bg-white dark:bg-[#111113]">
