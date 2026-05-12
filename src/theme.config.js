@@ -9,7 +9,7 @@ export const OWNER = {
   tagline: "I build scalable backend systems and AI-integrated applications.",
   bio: "Specializing in Spring Boot microservices, intelligent automation, and full-stack platforms that handle real engineering challenges at scale.",
   email: "waleed.ahmad2005@outlook.com",       // ← your real email address
-  resumeUrl: "",                      // ← paste your Google Drive / Notion / Dropbox URL here
+  resumeUrl: "https://drive.google.com/file/d/1aNyDEpe8DiUj0kwI34wua_meMWxRGCtZ/view?usp=sharing",                      // ← paste your Google Drive / Notion / Dropbox URL here
   links: {
     github: { label: "waleedahmad", url: "https://github.com/waleedahmad6199" },
     linkedin: { label: "Waleed Ahmad", url: "https://linkedin.com/in/waleedahmad" },
