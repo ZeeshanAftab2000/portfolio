@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-//  portfolio.jsx  ·  Waleed Ahmad
+//  portfolio.jsx  ·  Zeeshan Aftab
 //  All personalisation lives in theme.config.js
 // ─────────────────────────────────────────────────────────────
 
@@ -72,7 +72,7 @@ function NavBar({ dark, setDark, activeSection }) {
         <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           className="font-mono text-sm font-medium text-gray-900 dark:text-white flex items-center gap-2 group">
           <span className="text-cyan-500 group-hover:text-cyan-400 transition-colors">{">"}</span>
-          <span>waleed.ahmad</span>
+          <span>zeeshan.aftab</span>
           <span className="w-1.5 h-4 bg-cyan-500 ml-0.5 animate-pulse opacity-70" />
         </button>
 
@@ -136,14 +136,14 @@ function NavBar({ dark, setDark, activeSection }) {
 function AnimatedTerminalCard() {
   const lines = [
     { prompt: true, cmd: "whoami" },
-    { prompt: false, txt: "waleed.ahmad  →  backend engineer" },
+    { prompt: false, txt: "Raja.Zeeshan  →  Frontend Developer" },
     { prompt: true, cmd: "cat stack.txt" },
-    { prompt: false, txt: "Java · Spring Boot · Python · React" },
-    { prompt: false, txt: "PostgreSQL · Redis · Docker · K8s" },
+    { prompt: false, txt: "HTML · CSS · Javascript · Python · React" },
+    { prompt: false, txt: "Tailwind css · SQL · GIT" },
     { prompt: true, cmd: "echo $STATUS" },
     { prompt: false, txt: `🟢  ${OWNER.availability}`, green: true },
     { prompt: true, cmd: "cat focus.txt" },
-    { prompt: false, txt: "AI-integrated backends" },
+    { prompt: false, txt: "Scalable and Responsive Frontend" },
     { prompt: false, txt: "Scalable microservices" },
     { prompt: false, txt: "Automation-first architecture" },
   ];
@@ -238,19 +238,19 @@ function HeroSection() {
 function AboutSection() {
   const cards = [
     {
-      title: "Backend Architecture", desc: "Resilient microservices and distributed systems with Spring Boot and event-driven patterns.",
+      title: "UI/UX Development", desc: "Creating intuitive, responsive, and pixel-perfect interfaces with modern web standards.",
       icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>
     },
     {
-      title: "AI Systems", desc: "Integrating LLMs and ML pipelines into production backend systems using LangChain and OpenAI APIs.",
+      title: "Frontend Architecture", desc: "Designing scalable component libraries and managing complex application state with React and Redux.",
       icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10" /><path d="M12 8v4l3 3" /></svg>
     },
     {
-      title: "Automation", desc: "Workflow automation tools, CI/CD pipelines, and developer productivity systems.",
+      title: "Performance Optimization", desc: "Improving web vitals, minimizing bundle sizes, and ensuring smooth 60fps animations.",
       icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="16 3 21 3 21 8" /><line x1="4" y1="20" x2="21" y2="3" /><polyline points="21 16 21 21 16 21" /><line x1="15" y1="15" x2="21" y2="21" /></svg>
     },
     {
-      title: "Full Stack Dev", desc: "End-to-end products with React frontends backed by robust, scalable APIs.",
+      title: "Modern Ecosystem", desc: "Leveraging Tailwind CSS, Vite, and modern JS/TS for rapid and robust development.",
       icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M9 21V9" /></svg>
     },
   ];
@@ -260,12 +260,12 @@ function AboutSection() {
         <div className="grid lg:grid-cols-[1fr_1.4fr] gap-12 lg:gap-20 items-start">
           <div>
             <p className="font-mono text-xs text-cyan-500 dark:text-cyan-400 mb-3 uppercase tracking-widest">About</p>
-            <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-5 tracking-tight">Engineering reliable systems that scale</h2>
+            <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-5 tracking-tight">Crafting engaging digital experiences</h2>
             <p className="text-[15px] text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
-              I'm a backend-focused full stack developer with deep experience in Spring Boot microservices, AI-integrated systems, and automation-driven architectures.
+              I'm a frontend developer passionate about building fast, accessible, and interactive user interfaces using modern web technologies like React, JavaScript, and Tailwind CSS.
             </p>
             <p className="text-[15px] text-gray-600 dark:text-gray-400 leading-relaxed">
-              My work spans from zero-trust API gateways to AI-powered documentation generators. Clean architecture, observability, and maintainability are core to how I build.
+              My work spans from complex single-page applications to stunning landing pages. Clean component architecture, fluid animations, and a pixel-perfect approach are core to how I build.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -290,7 +290,7 @@ function SkillsSection() {
   return (
     <section id="skills" className="py-20 px-5 border-t border-gray-100 dark:border-white/[0.06] bg-gray-50/50 dark:bg-white/[0.015]">
       <div className="max-w-6xl mx-auto">
-        <p className="font-mono text-xs text-cyan-500 dark:text-cyan-400 mb-3 uppercase tracking-widest">Skills</p>
+        <p className="font-mono text-xs text-cyan-500 dark:text-cyan-400 mb-3 uppercase tracking-widest">Toolkit</p>
         <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 dark:text-white mb-10 tracking-tight">Technical toolkit</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {Object.entries(SKILLS).map(([cat, items]) => (

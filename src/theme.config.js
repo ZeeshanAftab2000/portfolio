@@ -4,15 +4,15 @@
 // ============================================================
 
 export const OWNER = {
-  name: "Waleed Ahmad",
-  title: "Backend-Focused Full Stack Developer",
-  tagline: "I build scalable backend systems and AI-integrated applications.",
-  bio: "Specializing in Spring Boot microservices, intelligent automation, and full-stack platforms that handle real engineering challenges at scale.",
-  email: "waleed.ahmad2005@outlook.com",       // ← your real email address
-  resumeUrl: "https://drive.google.com/file/d/1aNyDEpe8DiUj0kwI34wua_meMWxRGCtZ/view?usp=sharing",                      // ← paste your Google Drive / Notion / Dropbox URL here
+  name: "Zeeshan Aftab",
+  title: "Frontend Developer",
+  tagline: "I build responsive, accessible, and scalable frontend applications.",
+  bio: "Specializing in React, modern CSS frameworks, and building performant web applications that deliver exceptional user experiences.",
+  email: "zeeshan.aftab2000@.com",       // ← your real email address
+  resumeUrl: "https://drive.google.com/file/d/1mKCDbipQL9T8empC2YOmSYm7UP03m-oN/view?usp=sharing",                      // ← paste your Google Drive / Notion / Dropbox URL here
   links: {
-    github: { label: "waleedahmad", url: "https://github.com/waleedahmad6199" },
-    linkedin: { label: "Waleed Ahmad", url: "https://linkedin.com/in/waleedahmad" },
+    github: { label: "zeeshanaftab", url: "https://github.com/ZeeshanAftab2000" },
+    linkedin: { label: "Zeeshan Aftab", url: "https://linkedin.com/in/RajaZeeshanAftab" },
   },
   availability: "Open to opportunities",
 };
@@ -86,12 +86,8 @@ export const FONTS = {
 //  SKILLS  — edit categories and items freely
 // ============================================================
 export const SKILLS = {
-  Languages: ["Java", "Python", "TypeScript", "SQL", "Bash", "Kotlin"],
-  Frontend: ["React.js", "Next.js", "Tailwind CSS", "Vite", "HTML/CSS"],
-  Backend: ["Spring Boot", "FastAPI", "Node.js", "REST APIs", "gRPC", "GraphQL"],
-  Databases: ["PostgreSQL", "MySQL", "Redis", "MongoDB", "InfluxDB"],
-  "AI & Automation": ["LangChain", "OpenAI API", "Hugging Face", "Celery", "Airflow"],
-  Tools: ["Docker", "Kubernetes", "GitHub Actions", "Nginx", "Grafana", "Kafka"],
+  "Frontend Dev": ["HTML", "CSS", "JS", "PHP", "React", "Tailwind"],
+  Toolkit: ["Git", "SQL"],
 };
 
 // ============================================================
@@ -99,22 +95,10 @@ export const SKILLS = {
 // ============================================================
 export const PROJECTS = [
   {
-    name: "FlowIQ",
-    tagline: "AI-Powered Workflow Intelligence Platform",
-    description:
-      "Intelligent workflow automation engine that learns from business processes, detects bottlenecks, and auto-optimizes task routing using ML pipelines built on Spring Boot.",
-    tags: ["Spring Boot", "Python", "LangChain", "PostgreSQL", "Redis", "Docker"],
-    category: "AI Systems",
-    status: "Production",
-    github: { label: "waleedahmad/flowiq", url: "https://github.com/waleedahmad/flowiq" },
-    demo: { label: "flowiq.dev", url: "#" },
-    accent: "cyan",
-  },
-  {
     name: "Neon Labs",
     tagline: "Developer Infrastructure & Testing SDK",
     description:
-      "Full-featured SDK and developer toolkit for distributed system testing. Includes contract testing, load simulation, and CI/CD pipeline integration with real-time analytics.",
+      "Developed a dynamic website that allows users to explore and select PC components. Implemented backend functionality using PHP and SQL for storing and retrieving product data.",
     tags: ["Java", "Kotlin", "gRPC", "Kafka", "InfluxDB", "Grafana"],
     category: "Dev Tools",
     status: "Open Source",
@@ -123,52 +107,15 @@ export const PROJECTS = [
     accent: "emerald",
   },
   {
-    name: "E-Commerce Platform",
-    tagline: "Scalable Multi-Vendor Commerce Engine",
-    description:
-      "High-throughput multi-vendor e-commerce backend handling 50K+ concurrent users. Features event-driven inventory, payment orchestration, and real-time order tracking.",
-    tags: ["Spring Boot", "React", "MySQL", "Stripe", "RabbitMQ", "Nginx"],
-    category: "Full Stack",
+    name: "Prime Drive",
+    tagline: "Car Rental Store",
+    description: "A comprehensive car rental platform with seamless booking and vehicle management.",
+    tags: ["React", "Tailwind CSS", "Frontend"],
+    category: "Frontend",
     status: "Production",
-    github: { label: "waleedahmad/ecommerce", url: "https://github.com/waleedahmad/ecommerce" },
-    demo: { label: "Live demo", url: "#" },
+    github: { label: "zeeshan/primedrive", url: "#" },
+    demo: { label: "Live demo", url: "https://github.com/ZeeshanAftab2000/PrimeDrive" },
     accent: "cyan",
-  },
-  {
-    name: "Legacy Docs Generator",
-    tagline: "AI-Assisted Codebase Documentation Engine",
-    description:
-      "Automated documentation generator that parses legacy codebases, infers intent using LLMs, and produces structured Markdown/Confluence-ready documentation at scale.",
-    tags: ["Python", "OpenAI", "AST Parsing", "FastAPI", "Jinja2"],
-    category: "AI & Automation",
-    status: "Internal Tool",
-    github: { label: "waleedahmad/docgen", url: "https://github.com/waleedahmad/docgen" },
-    demo: { label: "Case study", url: "#" },
-    accent: "emerald",
-  },
-  {
-    name: "SentraCore",
-    tagline: "Zero-Trust API Gateway & Security Layer",
-    description:
-      "Enterprise-grade API gateway with zero-trust architecture, JWT/OAuth2 management, rate limiting, threat detection, and centralized audit logging for microservice clusters.",
-    tags: ["Spring Security", "OAuth2", "Redis", "Prometheus", "Helm", "K8s"],
-    category: "Infrastructure",
-    status: "Production",
-    github: { label: "waleedahmad/sentracore", url: "https://github.com/waleedahmad/sentracore" },
-    demo: { label: "Live demo", url: "#" },
-    accent: "cyan",
-  },
-  {
-    name: "DevLedger",
-    tagline: "Engineering Time & Delivery Tracker",
-    description:
-      "Lightweight project delivery tracking system built for small engineering teams. Git-integrated, sprint-aware, and designed for async-first distributed teams.",
-    tags: ["Next.js", "Prisma", "PostgreSQL", "GitHub API", "Vercel"],
-    category: "Dev Tools",
-    status: "Beta",
-    github: { label: "waleedahmad/devledger", url: "https://github.com/waleedahmad/devledger" },
-    demo: { label: "devledger.app", url: "#" },
-    accent: "emerald",
   },
 ];
 
